@@ -1,4 +1,4 @@
-# Binori Group: Real Estate Website
+# Binori Group: Real Estate Website Designs
 
 A single-page marketing website for Binori Group, a property developer in Ahmedabad. This repo is a showcase. The site's source is private client work.
 
